@@ -1,0 +1,7 @@
+[run]
+omit =
+    */transcription/tasks.py
+    
+
+[report]
+show_missing = true
